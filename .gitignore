@@ -1,0 +1,32 @@
+# Datos y resultados de corridas (se regeneran, pesan GB)
+datasets/
+logs/
+*.jsonl
+*_trace.jsonl
+
+# Modelos entrenados
+ckpt/
+normalization/
+*.pkl
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# LaTeX auxiliares (los .tex y .pdf si se versionan)
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Sistema
+.DS_Store
+.vscode/
+.idea/

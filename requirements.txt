@@ -1,0 +1,14 @@
+# Modelo e inferencia
+tensorflow==2.10.1
+numpy>=1.21,<2.0
+networkx>=2.6
+
+# Controlador SDN
+os-ken>=2.6
+
+# Analisis
+pandas>=1.3
+matplotlib>=3.5
+
+# Mininet se instala aparte (paquete del sistema):
+#   sudo apt install mininet openvswitch-switch
